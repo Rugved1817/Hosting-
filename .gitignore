@@ -1,0 +1,10 @@
+# --- Secrets ---
+# Never commit environment files. They contain sensitive API keys.
+.env
+
+# --- Python ---
+# Ignore virtual environment folders
+venv/
+*.venv/
+env/
+.env/
