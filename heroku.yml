@@ -1,0 +1,7 @@
+# This file tells Heroku how to build and run your Docker container.
+# It should be placed in the root directory of your project.
+build:
+  docker:
+    web: Dockerfile
+run:
+  web: uvicorn app.main:app --host 0.0.0.0 --port $PORT
